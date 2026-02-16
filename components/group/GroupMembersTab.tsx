@@ -1,15 +1,13 @@
-import Alert from "@blazejkustra/react-native-alert";
 import { Link } from "expo-router";
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  Modal,
+  ActivityIndicator, Alert, Modal,
   Pressable,
   ScrollView,
   StyleSheet,
   Text,
   TextInput,
-  View,
+  View
 } from "react-native";
 import EmptyState from "../dashboard/overview/EmptyState";
 import Card from "./Card";

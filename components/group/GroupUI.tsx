@@ -1,15 +1,14 @@
 // components/group/GroupUI.tsx
-import Alert from "@blazejkustra/react-native-alert";
 import { Feather } from "@expo/vector-icons";
 import React from "react";
 import {
-  Platform,
+  Alert, Platform,
   Pressable,
   StyleSheet,
   Text,
   TextInput,
   View,
-  ViewStyle,
+  ViewStyle
 } from "react-native";
 export const MAX_W = 980;
 

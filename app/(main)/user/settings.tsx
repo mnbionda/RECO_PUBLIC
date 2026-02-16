@@ -1,11 +1,10 @@
 // app/user/settings.tsx
-import Alert from "@blazejkustra/react-native-alert";
 import * as ImagePicker from "expo-image-picker";
 import { EmailAuthProvider, reauthenticateWithCredential, updateEmail, updatePassword, updateProfile } from "firebase/auth";
 import { doc, serverTimestamp, updateDoc } from "firebase/firestore";
 import { getDownloadURL, ref, uploadBytesResumable } from "firebase/storage";
 import React, { useEffect, useState } from "react";
-import { ActivityIndicator, Image, Platform, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
+import { ActivityIndicator, Alert, Image, Platform, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 import { UserContext } from "../../../context/UserContext";
 import { auth, db, storage } from "../../../lib/firebase";
 import { getUserProfile } from "../../../lib/services/users";

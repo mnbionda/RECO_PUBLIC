@@ -1,9 +1,7 @@
-import Alert from "@blazejkustra/react-native-alert";
 import * as ImagePicker from "expo-image-picker";
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  Image,
+  ActivityIndicator, Alert, Image,
   Modal,
   Platform,
   Pressable,
@@ -11,7 +9,7 @@ import {
   StyleSheet,
   Text,
   TextInput,
-  View,
+  View
 } from "react-native";
 import {
   deleteGroup,

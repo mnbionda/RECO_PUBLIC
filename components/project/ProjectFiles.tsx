@@ -1,17 +1,15 @@
 // components/project/ProjectFiles.tsx
-import Alert from "@blazejkustra/react-native-alert";
 import * as DocumentPicker from "expo-document-picker";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  Linking,
+  ActivityIndicator, Alert, Linking,
   Platform, // 👈 add this
   RefreshControl,
   ScrollView,
   StyleSheet,
   Text,
   TouchableOpacity,
-  View,
+  View
 } from "react-native";
 import { useAppUser } from "../../context/UserContext";
 import {

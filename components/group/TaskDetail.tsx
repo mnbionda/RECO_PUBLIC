@@ -1,17 +1,15 @@
 // components/group/TaskDetail.tsx
 import { getUserProfile } from "@/lib/services/users";
-import Alert from "@blazejkustra/react-native-alert";
 import * as DocumentPicker from "expo-document-picker";
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  Linking,
+  ActivityIndicator, Alert, Linking,
   Pressable,
   StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
-  View,
+  View
 } from "react-native";
 
 import type { UID } from "../../types/firestore";

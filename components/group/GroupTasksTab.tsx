@@ -1,11 +1,9 @@
 // components/group/GroupTasksTab.tsx
 import { getUserProfile } from "@/lib/services/users";
-import Alert from "@blazejkustra/react-native-alert";
 import DateTimePicker from "@react-native-community/datetimepicker";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
-  ActivityIndicator,
-  Modal,
+  ActivityIndicator, Alert, Modal,
   Platform,
   Pressable,
   ScrollView,
@@ -13,7 +11,7 @@ import {
   Text,
   TextInput,
   TouchableOpacity,
-  View,
+  View
 } from "react-native";
 import EmptyState from "../dashboard/overview/EmptyState";
 import Dropdown from "../ui/Dropdown";

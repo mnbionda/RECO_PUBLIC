@@ -1,17 +1,15 @@
 // components/group/GroupProjectsTab.tsx
-import Alert from "@blazejkustra/react-native-alert";
 import { Link } from "expo-router";
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  Modal,
+  ActivityIndicator, Alert, Modal,
   Pressable,
   ScrollView,
   StyleSheet,
   Switch,
   Text,
   TextInput,
-  View,
+  View
 } from "react-native";
 
 import EmptyState from "../dashboard/overview/EmptyState";

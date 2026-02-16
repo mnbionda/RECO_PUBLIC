@@ -1,15 +1,13 @@
 // app/(main)/group/[groupId].tsx
-import Alert from "@blazejkustra/react-native-alert";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  ImageBackground,
+  ActivityIndicator, Alert, ImageBackground,
   Pressable,
   ScrollView,
   StyleSheet,
   Text,
-  View,
+  View
 } from "react-native";
 
 import TopTabs from "../../../components/dashboard/TopTabs";
